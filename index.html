@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merry Christmas, Bebe!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="lights">
+        <span>✦</span><span>●</span><span>✦</span>
+        <span>●</span><span>✦</span><span>●</span>
+        <span>✦</span><span>●</span><span>✦</span>
+    </div>
+
+    <div id="snow"></div>
+
+    <!-- HOME PAGE -->
+    <section class="page active" id="home">
+
+        <div class="hanging-decor">🎄 ❄️ 🎁 ❄️ 🎄</div>
+
+        <div class="home-content">
+            <p class="script-title">Merry Christmas, Bebe!</p>
+
+            <button class="envelope" onclick="showPage('choices')">
+                <span class="envelope-icon">💌</span>
+                <span class="seal">♥</span>
+            </button>
+
+            <p class="tap-text">Tap the envelope to open!</p>
+        </div>
+
+        <div class="corner-gift">🎁</div>
+        <div class="corner-tree">🎄</div>
+
+    </section>
+
+    <!-- CHOICES PAGE -->
+    <section class="page" id="choices">
+
+        <div class="hanging-decor">🎀 ❄️ 🎄 ❄️ 🎀</div>
+
+        <h1 class="choice-title">For you ♡</h1>
+
+        <div class="choices">
+
+            <button class="choice" onclick="showPage('letter')">
+                <span class="choice-image">💌</span>
+                <span>Letter</span>
+            </button>
+
+            <button class="choice" onclick="showPage('flower')">
+                <span class="choice-image">💐</span>
+                <span>Flower</span>
+            </button>
+
+            <button class="choice" onclick="showPage('song')">
+                <span class="choice-image">🎵</span>
+                <span>A Song for You</span>
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- LETTER PAGE -->
+    <section class="page detail-page" id="letter">
+
+        <div class="letter-paper">
+
+            <div class="letter-decoration">🎀 ✦ ❄️ ✦ 🎀</div>
+
+            <h2>Merry Christmas, Bebe! ❤️</h2>
+
+            <div class="letter-text">
+
+                <p>Merry christmas, bebe!</p>
+
+                <p>Merry Christmas bebeeeeeee grabe hindi ko din inexpect na mag uusap ulit tayo ng ganto HAHAHAHAHA nakakamiss sobra akala ko non hindi mo ako papansinin na ulit kasi kinausap na ulit kita maling akala pala mukhang mag tutuloy tuloy nato eh HAHAHAHAH imissyou bebe 2nd Christmas natin to na mag kasama HAHAHAH grabeng plot twist to bago mag 2027 sana hindi lang dito sa 2026 yung magiging journey natin sana pag nag 2027 ay ok pa din tayo walang toxic yes mag aaway tayo pero naintindihan natin kung ano yung nangyari nung past sana maayos natin at sana maitama natin lahat gusto ko lang sabihin na sobrang saya ko na nakuha ulit kita hinding hindi na kita papakawalan ewan ko lang sayo? WAHAHAHAHHAA basta hindi mo na mararanasan na mag beg para mahalin ka at para lang sa attention na gusto mo hanggat kaya ko ibigay ang gusto mo ibibigay ko sayo dahil deserve mo na mahalin ka ng sobra sobra pa sa binibigay mo iloveyousomuchieee my baby! My everthingggggg! mwaaaa</p>
+
+            </div>
+
+            <div class="letter-ending">With love, always. ♡</div>
+
+        </div>
+
+        <button class="back-button" onclick="showPage('choices')">BACK</button>
+
+    </section>
+
+    <!-- FLOWER PAGE -->
+    <section class="page detail-page" id="flower">
+
+        <div class="flower-card">
+
+            <p class="small-heading">A LITTLE GIFT FOR YOU</p>
+
+            <div class="flower-frame">
+                <img src="flower.jpg" alt="A bouquet of flowers">
+            </div>
+
+            <h2>Flowers for you ♡</h2>
+
+            <p class="flower-note">
+                A little bouquet for someone as special as you.
+                You deserve all the beautiful things in life. ❤️
+            </p>
+
+        </div>
+
+        <button class="back-button" onclick="showPage('choices')">BACK</button>
+
+    </section>
+
+    <!-- SONG PAGE -->
+    <section class="page detail-page" id="song">
+
+        <div class="song-card">
+
+            <p class="small-heading">A SONG DEDICATED TO YOU</p>
+
+            <button class="vinyl" id="vinylButton" onclick="playSong()">
+                ♫
+            </button>
+
+            <h2>A song for you</h2>
+
+            <p class="song-note">
+                A special song, just for you. ♡
+            </p>
+
+            <audio id="mySong" src="our_song.mp4"></audio>
+
+        </div>
+
+        <button class="back-button" onclick="showPage('choices')">BACK</button>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
